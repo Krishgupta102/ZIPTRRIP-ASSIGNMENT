@@ -1,0 +1,9 @@
+/*
+ * App.css — intentionally empty.
+ *
+ * All global styles, Tailwind utilities, and component tokens are defined in
+ * index.css which is imported directly by main.jsx.
+ *
+ * This file is retained to avoid breaking any future direct imports, but
+ * contains no styles of its own.
+ */

@@ -1,0 +1,43 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.container{
+
+    display:flex;
+
+    width:100%;
+
+    border:2px solid #000;
+}
+
+.fixed{
+
+    width:100px;
+
+    background:#4CAF50;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+}
+
+.middle{
+
+    flex:1;
+
+    background:#2196F3;
+
+    color:white;
+
+    padding:20px;
+}
+
+.box{
+
+    border:1px solid white;
+}

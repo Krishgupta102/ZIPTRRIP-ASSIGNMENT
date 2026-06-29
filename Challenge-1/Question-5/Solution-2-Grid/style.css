@@ -1,0 +1,40 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.container{
+
+    display:grid;
+
+    grid-template-columns:100px 1fr 100px;
+
+    width:100%;
+}
+
+.box{
+
+    padding:20px;
+
+    color:white;
+
+    text-align:center;
+
+    border:1px solid white;
+}
+
+.left{
+
+    background:#4CAF50;
+}
+
+.middle{
+
+    background:#2196F3;
+}
+
+.right{
+
+    background:#FF5722;
+}
